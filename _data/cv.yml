@@ -78,6 +78,21 @@ cv:
           - Introduced a Bayesian reliability estimator for candidate prompts and improved factual precision by 12% on internal medical QA benchmarks.
 
     Publications:
+      - title: Uncovering Epileptic Seizure Propagation Using Knowledge Graph-based Reinforcement Learning
+        authors:
+          - Shihao Yang
+          - Zirui Wen
+          - Erafat Rehim
+          - Vasileios Kokkinos
+          - Alexander Weil
+          - Yen-Cheng Shih
+          - Yo-Tsen Liu
+          - Feng Liu
+        publisher: IISE Transactions
+        releaseDate: 2026-12-15
+        url: https://doi.org/10.1080/24725854.2026.2779667
+        summary: We used the order in which symptoms appeared to infer how seizures spread through the brain.
+
       - title: Observable and Null-Space Electrophysiological Source Imaging with Diffusion Priors
         authors:
           - Zirui Wen
