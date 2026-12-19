@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper on **[tracing seizure propagation with knowledge graphs and reinforcement learning](https://doi.org/10.1080/24725854.2026.2779667)** is now available online in _IISE Transactions_.
+Our paper, **[Uncovering Epileptic Seizure Propagation Using Knowledge Graph-based Reinforcement Learning](https://doi.org/10.1080/24725854.2026.2779667)**, is now available online in _IISE Transactions_.
